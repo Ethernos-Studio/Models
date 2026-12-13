@@ -45,19 +45,22 @@
 ### Github Release
 
 - Mon3tr模型（RVC）
-  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-Mon3tr-Chinese
-  - 日语：https://github.com/Ethernos-Studio/Models/releases#release-Mon3tr-Japanese
-  - 英语：https://github.com/Ethernos-Studio/Models/releases#release-AE-RVC-009
+  - 中文：https://github.com/Ethernos-Studio/Models/releases/tag/Mon3tr-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases/tag/Mon3tr-Japanese
+  - 英语：https://github.com/Ethernos-Studio/Models/releases/tag/AE-RVC-009
 - Mon3tr模型（GPT-SoVITS）
-  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-AE-SVS-001
+  - 中文：https://github.com/Ethernos-Studio/Models/releases/tag/AE-SVS-001
 - 普瑞赛斯模型
-  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-Priestess-Chinese
-  - 日语：https://github.com/Ethernos-Studio/Models/releases#release-Priestess-Japanese
+  - 中文：https://github.com/Ethernos-Studio/Models/releases/tag/Priestess-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases/tag/Priestess-Japanese
 - 维什戴尔模型
-  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-Wisadel-Chinese
-  - 日语：https://github.com/Ethernos-Studio/Models/releases#release-Wisadel-Japanese
+  - 中文：https://github.com/Ethernos-Studio/Models/releases/tag/Wisadel-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases/tag/Wisadel-Japanese
 - 丰川祥子（联动）模型
-  - 特殊（日语）：https://github.com/Ethernos-Studio/Models/releases#release-AE-RVC-008
+  - 特殊（日语）：https://github.com/Ethernos-Studio/Models/releases/tag/AE-RVC-008
+- 凯尔希模型
+  - 中文：https://github.com/Ethernos-Studio/Models/releases/tag/AMA10-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases/tag/AMA-10Japanese
 
 ### Hugging Face
 

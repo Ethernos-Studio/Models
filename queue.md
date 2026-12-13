@@ -10,6 +10,13 @@
 >
 > 2026/11/28: 最新的模型可能不在Hugging Face，[百度网盘](https://pan.baidu.com/s/1usxdcbG75RSWSWyTTaerzg?pwd=etns)上更新更快
 
+## 特殊队列
+
+> 特殊队列是我自己想要训练的模型
+
+- 2026/12/13: 凯尔希思横托模型
+- 2026/12/13: 凯尔希&凯尔希思衡托模型
+
 ## 队列（先进先出）
 
 （优先训练）
@@ -25,10 +32,41 @@
 
 ## 已经训练完的原队列内模型
 
-- 2026/10/27: 铃兰中文模型 R2-Suzuran-Chinese-X ( R2-Suzuran-Chinese-441-v1.0 2026/11/28训练完毕 )
+- 2026/11/25：能天使中文模型 R2-Exusiai-Chinese-X ( R2-Exusiai-Chinese-441-v1.0 2026/11/28训练完毕 https://huggingface.co/Ethernos/R2-Exusiai-Chinese-441-v1 )
 
 ### 仅百度网盘
 
 - 2026/11/18: 黍中文模型 R2-Shu-Chinese-X ( R2-Shu-Chinese-441-v1.0 2026/11/28训练完毕 )
 - 2026/11/19：斯卡蒂中文模型 R2-Skadi-Chinese-X ( R2-Skadi-Chinese-441-v1.0 2026/11/28训练完毕 )
-- 2026/11/25：能天使中文模型 R2-Exusiai-Chinese-X ( R2-Exusiai-Chinese-441-v1.0 2026/11/28训练完毕 )
+- 2026/10/27: 铃兰中文模型 R2-Suzuran-Chinese-X ( R2-Suzuran-Chinese-441-v1.0 2026/11/28训练完毕 )
+
+## 已经训练完的模型
+
+### Github Release
+
+- Mon3tr模型（RVC）
+  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-Mon3tr-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases#release-Mon3tr-Japanese
+  - 英语：https://github.com/Ethernos-Studio/Models/releases#release-AE-RVC-009
+- Mon3tr模型（GPT-SoVITS）
+  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-AE-SVS-001
+- 普瑞赛斯模型
+  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-Priestess-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases#release-Priestess-Japanese
+- 维什戴尔模型
+  - 中文：https://github.com/Ethernos-Studio/Models/releases#release-Wisadel-Chinese
+  - 日语：https://github.com/Ethernos-Studio/Models/releases#release-Wisadel-Japanese
+- 丰川祥子（联动）模型
+  - 特殊（日语）：https://github.com/Ethernos-Studio/Models/releases#release-AE-RVC-008
+
+### Hugging Face
+
+- 迷迭香模型
+  - 中文：https://huggingface.co/Ethernos/ArkEcho-R2-MDX-Chinese-Full
+- 可露希尔模型（GPT-SoVITS）
+  - 中文：https://huggingface.co/Ethernos/ArkEcho-GSV-Closure-Chinese-Full
+- 阿米娅模型
+  - 中文：https://huggingface.co/Ethernos/ArkEcho-R2-Amiya-Chinese-Heavy
+- 能天使模型
+  - 中文：https://huggingface.co/Ethernos/R2-Exusiai-Chinese-441-v1
+

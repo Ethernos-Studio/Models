@@ -14,10 +14,20 @@
 
 （优先训练）
 
-- ~~2026/10/27: 铃兰中文模型 R2-Suzuran-Chinese-X~~ ( R2-Suzuran-Chinese-441-v1.0 2026/11/28训练完毕 )
-- ~~2026/11/18: 黍中文模型 R2-Shu-Chinese-X~~ ( R2-Shu-Chinese-441-v1.0 2026/11/28训练完毕 )
-- ~~2026/11/19：斯卡蒂中文模型 R2-Skadi-Chinese-X~~ ( R2-Skadi-Chinese-441-v1.0 2026/11/28训练完毕 )
-- ~~2026/11/25：能天使中文模型 R2-Exusiai-Chinese-X~~ ( R2-Exusiai-Chinese-441-v1.0 2026/11/28训练完毕 )
 - 2026/11/28: 初雪中文模型 R2-Pramanix-Chinese-X
+- 2026/12/5: 德克萨斯中文模型
+- 2026/12/5: 莫菲丝中文模型
+- 2026/12/8: 阿尔图罗中文模型
+- 2026/12/12: 缪尔赛斯中文模型
 
 （排后训练）
+
+## 已经训练完的原队列内模型
+
+- 2026/10/27: 铃兰中文模型 R2-Suzuran-Chinese-X ( R2-Suzuran-Chinese-441-v1.0 2026/11/28训练完毕 )
+
+### 仅百度网盘
+
+- 2026/11/18: 黍中文模型 R2-Shu-Chinese-X ( R2-Shu-Chinese-441-v1.0 2026/11/28训练完毕 )
+- 2026/11/19：斯卡蒂中文模型 R2-Skadi-Chinese-X ( R2-Skadi-Chinese-441-v1.0 2026/11/28训练完毕 )
+- 2026/11/25：能天使中文模型 R2-Exusiai-Chinese-X ( R2-Exusiai-Chinese-441-v1.0 2026/11/28训练完毕 )

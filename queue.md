@@ -73,3 +73,8 @@
 - 能天使模型
   - 中文：https://huggingface.co/Ethernos/R2-Exusiai-Chinese-441-v1
 
+### 仅百度网盘
+- 黍中文模型
+- 斯卡蒂中文模型
+- 铃兰中文模型
+
